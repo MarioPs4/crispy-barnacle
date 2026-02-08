@@ -1,1 +1,9 @@
+name: Release
 
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: "Version bump (patch/minor/major)"
+        required: true
+        default: "patch"
